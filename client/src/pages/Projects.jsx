@@ -6,7 +6,7 @@ const Projects = () => {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        fetch('http://localhost:5000/api/projects')
+        fetch('https://aifa-portfolio.onrender.com/api/projects')
             .then(res => res.json())
             .then(data => {
                 setProjects(data);
